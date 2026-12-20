@@ -133,7 +133,7 @@ jobs:
           // Testing only. Anonymous access is for personal use; the live feed needs the paid token.
           const OW_ALLOW_ANON = process.env.OW_ALLOW_ANON === "1";
           const UA = "ae-rhine-ais/2.0 (+https://github.com/Adamexperiences/ae-rhine-ais)";
-          const CHUNK = OW_TOKEN ? 100 : 10; // anonymous requests may name at most 10 MMSIs
+          const CHUNK = OW_TOKEN ? 50 : 10; // MMSIs per request: 50 with a token (safe for every plan), 10 anonymous
           const LIVE_MIN = 15; // heard in the last 15 minutes counts as live (ageMin 0)
           const PREV_URL = "https://adamexperiences.github.io/ae-rhine-ais/ships.json";
           const CARRY_MOORED_MIN = 525600; // 365 days: never expire. Ships dock for several days at a time.
